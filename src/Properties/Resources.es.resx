@@ -67,7 +67,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="LicenseInfo" xml:space="preserve">
-    <value>Este programa se proporciona SIN NINGÚN TIPO DE GARANTÍA, en la medida en que lo permita la ley.
+    <value>Este programa se distribuye SIN NINGÚN TIPO DE GARANTÍA, en la medida en que lo permita la ley.
 Puedes redistribuir copias de este programa bajo los términos de la Licencia Pública General Reducida de GNU.</value>
     <comment>Automatically translated.</comment>
   </data>
@@ -76,11 +76,11 @@ Puedes redistribuir copias de este programa bajo los términos de la Licencia P�
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionCollectFiles" xml:space="preserve">
-    <value>La ruta {PATH} del archivo ZIP que se va a crear desde el directorio de instalación. Déjalo sin definir para no crear ningún archivo ZIP.</value>
+    <value>El {PATH} del archivo ZIP que se va a crear a partir del directorio de instalación. Déjalo sin definir para no crear ningún archivo ZIP.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionForce" xml:space="preserve">
-    <value>Sobrescribir los archivos existentes.</value>
+    <value>Sobrescribe los archivos existentes.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionHelp" xml:space="preserve">

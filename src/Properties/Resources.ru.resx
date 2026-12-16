@@ -84,11 +84,11 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionHelp" xml:space="preserve">
-    <value>Показать встроенную справку.</value>
+    <value>Отобразить встроенную справку.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionInstallationDirectory" xml:space="preserve">
-    <value>{PATH}, в котором установлено приложение, которое необходимо захватить. Оставьте значение не заданным для автоматического определения.</value>
+    <value>{PATH}, в котором установлено приложение, которое необходимо захватить. Оставьте не задано для автоматического определения.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionMainExe" xml:space="preserve">
